@@ -22,7 +22,9 @@
 <tr><td>Údaje k funkcím serveru: výsledek ověření nového člena, ověření médií, zvolená barva, účast v komunitním hlasování</td><td>Ověřování nových členů, kontrola příloh, barevné role, hlasování</td><td>Ověření médií platí 30 dní; ostatní po dobu členství nebo do žádosti o smazání</td></tr>
 <tr><td>Příchody a odchody členů (včetně stáří účtu)</td><td>Log pro vedení serveru, přidělení role „neověřený“ novým členům</td><td>Zprávy v kanálu logů zůstávají, dokud je vedení nesmaže</td></tr>
 <tr><td>Statistiky serveru: denní souhrnné počty (zprávy, příchody, odchody, minuty ve voice, počet členů) a seznam ID aktivních uživatelů za den</td><td>Statistiky a grafy aktivity serveru</td><td>Souhrnné počty bez osobních údajů trvale; seznam aktivních uživatelů přibližně 13 měsíců</td></tr>
-<tr><td>Stav (presence) – pouze informace, zda právě streamuješ</td><td>Přidělení a odebrání role „Aktuálně streamuje!“</td><td>Neukládá se</td></tr>
+<tr><td>Stav (presence) – informace, zda právě streamuješ</td><td>Přidělení a odebrání role „Aktuálně streamuje!“</td><td>Neukládá se</td></tr>
+<tr><td>Stav (presence) – hry, které hraješ (aktivita „Hraje …“): název hry, celkový čas, počet spuštění a kdy naposledy</td><td>Příkaz <code>/hry</code>, žebříčky her a hledání spoluhráčů</td><td>Po dobu členství, dokud si záznam nevypneš, nebo do žádosti o smazání</td></tr>
+<tr><td>Stav (presence) – hudba, kterou posloucháš (aktivita „Poslouchá …“, např. Spotify): interpreti, názvy skladeb, obal alba, čas poslechu, počet přehrání a kdy naposledy</td><td>Příkaz <code>/hudba</code> a žebříčky interpretů a skladeb</td><td>Po dobu členství, dokud si záznam nevypneš, nebo do žádosti o smazání</td></tr>
 </table>
 <p>Obsah zpráv bot čte také kvůli kontrole příloh (ověření médií), kanálu hlasových zpráv a ochraně proti spamu. Záznam zpráv se týká jen zpráv odeslaných na serveru Česko-slovenská Komunita, nezahrnuje soukromé zprávy ani přílohy (jen poznámku, že zpráva přílohu měla) a vybrané kanály se nezaznamenávají vůbec. Zaznamenané zprávy vidí pouze moderátoři serveru.</p>
 
@@ -30,6 +32,7 @@
 <ul>
 <li>Příkazem <code>-zaznam</code> si můžeš kdykoliv <strong>vypnout záznam svých zpráv</strong> (zároveň se smaže dosavadní záznam), znovu ho zapnout, jen smazat dosavadní záznam nebo zobrazit stav.</li>
 <li>Svá uložená nastavení kanálů smažeš tlačítkem <em>Resetovat</em> v rozhraní kanálu.</li>
+<li>Záznam her a hudby si vypneš tlačítkem <em>Vypnout záznam her</em> v <code>/hry</code> a <em>Vypnout záznam hudby</em> v <code>/hudba</code> (zároveň se smaže dosavadní záznam). Bot nic nezaznamená ani tehdy, když v Discordu vypneš sdílení aktivity.</li>
 <li>O smazání ostatních údajů nebo o jejich výpis můžeš požádat přes kontakt výše. Vyřídíme to bez zbytečného odkladu, nejpozději do 30 dní.</li>
 </ul>
 
@@ -61,13 +64,16 @@
 <tr><td>Server feature data: new member verification result, media verification, chosen colour, participation in community votes</td><td>Member verification, attachment checks, colour roles, votes</td><td>Media verification is valid for 30 days; the rest for the duration of membership or until deletion is requested</td></tr>
 <tr><td>Members joining and leaving (including account age)</td><td>Log for server staff, assigning the “unverified” role to new members</td><td>Messages in the log channel stay until staff delete them</td></tr>
 <tr><td>Server statistics: daily aggregate counts (messages, joins, leaves, voice minutes, member count) and a daily list of active user IDs</td><td>Server activity statistics and charts</td><td>Aggregate counts without personal data indefinitely; the list of active users for about 13 months</td></tr>
-<tr><td>Presence – only whether you are currently streaming</td><td>Adding and removing the “Aktuálně streamuje!” (currently streaming) role</td><td>Not stored</td></tr>
+<tr><td>Presence – whether you are currently streaming</td><td>Adding and removing the “Aktuálně streamuje!” (currently streaming) role</td><td>Not stored</td></tr>
+<tr><td>Presence – games you play (“Playing …” activity): game name, total time, number of sessions and when last played</td><td>The <code>/hry</code> command, game leaderboards and finding teammates</td><td>For the duration of membership, until you turn recording off, or until you request deletion</td></tr>
+<tr><td>Presence – music you listen to (“Listening to …” activity, e.g. Spotify): artists, track titles, album cover, listening time, play count and when last played</td><td>The <code>/hudba</code> command and artist and track leaderboards</td><td>For the duration of membership, until you turn recording off, or until you request deletion</td></tr>
 </table>
 <p>The bot also reads message content for attachment checks (media verification), the voice-message channel and spam protection. The message log only covers messages sent on the Česko-slovenská Komunita server. It does not include direct messages or attachment contents (only a note that a message had an attachment), and selected channels are excluded entirely. Logged messages are visible only to server moderators.</p>
 <h2>3. Opting out and deletion</h2>
 <ul>
 <li>With the <code>-zaznam</code> command you can <strong>opt out of message logging</strong> at any time (this also deletes your existing log), opt back in, delete your existing log only, or view the current status.</li>
 <li>You can delete your saved channel settings with the <em>Reset</em> button in the channel interface.</li>
+<li>You can turn off game and music recording with the <em>Vypnout záznam her</em> button in <code>/hry</code> and <em>Vypnout záznam hudby</em> in <code>/hudba</code> (this also deletes your existing records). Nothing is recorded if you turn off activity sharing in Discord either.</li>
 <li>To request deletion or a copy of any other data, use the contact above. We respond without undue delay, at the latest within 30 days.</li>
 </ul>
 <h2>4. Storage and access</h2>
