@@ -26,6 +26,8 @@
 <tr><td>Stav (presence) – informace, zda právě streamuješ</td><td>Přidělení a odebrání role „Aktuálně streamuje!“</td><td>Neukládá se</td></tr>
 <tr><td>Stav (presence) – hry, které hraješ (aktivita „Hraje …“): název hry, celkový čas, počet spuštění a kdy naposledy</td><td>Příkaz <code>/hry</code>, žebříčky her a hledání spoluhráčů; oznámení milníků v kanálu #příkazy (např. 100 hodin ve hře) – bot si pamatuje, které milníky už oznámil</td><td>Po dobu členství, dokud si záznam nevypneš, nebo do žádosti o smazání</td></tr>
 <tr><td>Stav (presence) – hudba, kterou posloucháš (aktivita „Poslouchá …“, např. Spotify): interpreti, názvy skladeb, název a obal alba, čas poslechu, počet přehrání a kdy naposledy; seznam posledních 150 přehrání s časem</td><td>Příkaz <code>/hudba</code> a žebříčky interpretů, skladeb a alb; souhrnný týdenní žebříček (bez jmen členů) pro týdenní souhrn; seznam posledních přehrání vidí jen vedení kvůli kontrole podezřele vysokých počtů; oznámení milníků v kanálu #příkazy (např. 100 hodin u interpreta)</td><td>Po dobu členství, dokud si záznam nevypneš, nebo do žádosti o smazání</td></tr>
+<tr><td>AI: poznámky z povídání s botem (např. přezdívka, oblíbené hry, koníčky – jen co sám/sama botovi napíšeš)</td><td>Aby bot při dalším povídání věděl, s kým mluví</td><td>Do příkazu <code>/ai zapomen</code> nebo žádosti o smazání; nejvýš 25 posledních poznámek</td></tr>
+<tr><td>AI: text zpráv v chatu a v ticketech (jen ke zpracování, neukládá se)</td><td>Odpovědi bota, když ho označíš (vidí posledních 20 zpráv v kanálu), návrhy odpovědí pro vedení v ticketech a upozornění vedení na urážky, nenávist a výhrůžky v chatu (o trestu vždy rozhoduje člověk)</td><td>Neukládá se; upozornění v kanálu logů zůstávají, dokud je vedení nesmaže</td></tr>
 </table>
 <p>Obsah zpráv bot čte také kvůli kontrole příloh (ověření médií), kanálu hlasových zpráv a ochraně proti spamu. Záznam zpráv se týká jen zpráv odeslaných na serveru Česko-slovenská Komunita, nezahrnuje soukromé zprávy ani přílohy (jen poznámku, že zpráva přílohu měla) a vybrané kanály se nezaznamenávají vůbec. Zaznamenané zprávy vidí pouze moderátoři serveru.</p>
 
@@ -34,11 +36,12 @@
 <li>Příkazem <code>-zaznam</code> si můžeš kdykoliv <strong>vypnout záznam svých zpráv</strong> (zároveň se smaže dosavadní záznam), znovu ho zapnout, jen smazat dosavadní záznam nebo zobrazit stav.</li>
 <li>Svá uložená nastavení kanálů smažeš tlačítkem <em>Resetovat</em> v rozhraní kanálu.</li>
 <li>Záznam her a hudby si vypneš tlačítkem ⚙️ (nastavení záznamu) pod svým přehledem v <code>/hry</code> a <code>/hudba</code> (zároveň se smaže dosavadní záznam). Bot nic nezaznamená ani tehdy, když v Discordu vypneš sdílení aktivity.</li>
+<li>Příkazem <code>/ai zapomen</code> smažeš poznámky, které si o tobě pamatuje AI, a vypneš jejich ukládání (<code>/ai pamatuj</code> ho zase zapne).</li>
 <li>O smazání ostatních údajů nebo o jejich výpis můžeš požádat přes kontakt výše. Vyřídíme to bez zbytečného odkladu, nejpozději do 30 dní.</li>
 </ul>
 
 <h2>4. Kde jsou data uložena a kdo k nim má přístup</h2>
-<p>Data jsou uložena na serveru v cloudu Oracle v Evropské unii (Frankfurt). Zálohy nastavení, moderačních záznamů, údajů o aktivitě a statistik (bez záznamu zpráv) se jednou denně ukládají do soukromého, neveřejného repozitáře. Přístup k datům má pouze provozovatel bota, moderační záznamy a záznam zpráv vidí v Discordu pouze moderátoři serveru.</p>
+<p>Data jsou uložena na serveru v cloudu Oracle v Evropské unii (Frankfurt). AI běží na vlastním počítači provozovatele (model v aplikaci LM Studio), zprávy se neposílají žádné cizí AI službě. Zálohy nastavení, moderačních záznamů, údajů o aktivitě a statistik (bez záznamu zpráv) se jednou denně ukládají do soukromého, neveřejného repozitáře. Přístup k datům má pouze provozovatel bota, moderační záznamy a záznam zpráv vidí v Discordu pouze moderátoři serveru.</p>
 <p>Data <strong>neprodáváme, nesdílíme</strong> s třetími stranami (kromě Discordu samotného a poskytovatelů hostingu uvedených výše) a <strong>nepoužíváme je k trénování umělé inteligence</strong> ani k reklamě.</p>
 
 <h2>5. Tvoje práva</h2>
@@ -68,6 +71,8 @@
 <tr><td>Presence – whether you are currently streaming</td><td>Adding and removing the “Aktuálně streamuje!” (currently streaming) role</td><td>Not stored</td></tr>
 <tr><td>Presence – games you play (“Playing …” activity): game name, total time, number of sessions and when last played</td><td>The <code>/hry</code> command, game leaderboards and finding teammates; milestone announcements in #příkazy (e.g. 100 hours in a game) – the bot remembers which milestones it already announced</td><td>For the duration of membership, until you turn recording off, or until you request deletion</td></tr>
 <tr><td>Presence – music you listen to (“Listening to …” activity, e.g. Spotify): artists, track titles, album name and cover, listening time, play count and when last played; a list of the last 150 plays with their time</td><td>The <code>/hudba</code> command and artist, track and album leaderboards; an aggregate weekly chart (without member names) for the weekly summary; the list of recent plays is visible only to staff, to check suspiciously high counts; milestone announcements in #příkazy (e.g. 100 hours with an artist)</td><td>For the duration of membership, until you turn recording off, or until you request deletion</td></tr>
+<tr><td>AI: notes from chatting with the bot (e.g. nickname, favourite games, hobbies – only what you tell the bot yourself)</td><td>So the bot knows who it is talking to next time</td><td>Until you use <code>/ai zapomen</code> or request deletion; at most the 25 latest notes</td></tr>
+<tr><td>AI: text of chat and ticket messages (processed only, not stored)</td><td>Bot replies when you mention it (it sees the last 20 messages in the channel), reply drafts for staff in tickets, and alerts to staff about insults, hate and threats in chat (a human always decides on any penalty)</td><td>Not stored; alerts in the log channel stay until staff delete them</td></tr>
 </table>
 <p>The bot also reads message content for attachment checks (media verification), the voice-message channel and spam protection. The message log only covers messages sent on the Česko-slovenská Komunita server. It does not include direct messages or attachment contents (only a note that a message had an attachment), and selected channels are excluded entirely. Logged messages are visible only to server moderators.</p>
 <h2>3. Opting out and deletion</h2>
@@ -75,10 +80,11 @@
 <li>With the <code>-zaznam</code> command you can <strong>opt out of message logging</strong> at any time (this also deletes your existing log), opt back in, delete your existing log only, or view the current status.</li>
 <li>You can delete your saved channel settings with the <em>Reset</em> button in the channel interface.</li>
 <li>You can turn off game and music recording with the ⚙️ (recording settings) button under your overview in <code>/hry</code> and <code>/hudba</code> (this also deletes your existing records). Nothing is recorded if you turn off activity sharing in Discord either.</li>
+<li><code>/ai zapomen</code> deletes the notes the AI keeps about you and turns them off (<code>/ai pamatuj</code> turns them back on).</li>
 <li>To request deletion or a copy of any other data, use the contact above. We respond without undue delay, at the latest within 30 days.</li>
 </ul>
 <h2>4. Storage and access</h2>
-<p>Data is stored on a server in Oracle Cloud within the European Union (Frankfurt). Settings, moderation records, activity data and statistics (excluding the message log) are backed up daily to a private, non-public repository. Only the bot operator has access to the stored data; moderation records and the message log are visible on Discord only to server moderators.</p>
+<p>Data is stored on a server in Oracle Cloud within the European Union (Frankfurt). The AI runs on the operator's own computer (a model in LM Studio); messages are not sent to any third-party AI service. Settings, moderation records, activity data and statistics (excluding the message log) are backed up daily to a private, non-public repository. Only the bot operator has access to the stored data; moderation records and the message log are visible on Discord only to server moderators.</p>
 <p>We <strong>do not sell or share</strong> data with third parties (other than Discord itself and the hosting providers listed above) and we <strong>do not use it to train AI or machine-learning models</strong> or for advertising.</p>
 <h2>5. Your rights</h2>
 <p>Under the GDPR you have the right to access, rectify and erase your data, to restrict processing and to object. You may also lodge a complaint with a supervisory authority. The legal basis for processing is our legitimate interest in a safe, moderated community.</p>
